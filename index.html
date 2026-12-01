@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A coursework portfolio exploring network transport, packet analysis, and distributed computation.">
+  <title>Networking Lab Notebook</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">Lab Notebook</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <p class="kicker">CSI205TC course portfolio</p>
+        <h1 id="title">Networking<br>Lab Notebook</h1>
+        <p>I build small experiments to see how data moves between sockets, through a browser, and across distributed execution stages.</p>
+        <a class="button" href="#projects">Explore the projects</a>
+      </div>
+      <figure class="trace" aria-label="A schematic showing how the sender and receiver exchange SYN, SYN ACK and ACK to open a TCP connection">
+        <figcaption>Opening a TCP connection</figcaption>
+        <div class="trace-sheet" aria-hidden="true">
+          <div class="endpoints"><span>Client</span><span>Server</span></div>
+          <div class="exchange forward"><span>SYN</span><i></i></div>
+          <div class="exchange reverse"><span>SYN + ACK</span><i></i></div>
+          <div class="exchange forward"><span>ACK</span><i></i></div>
+          <div class="trace-endpoints"><span></span><span></span></div>
+        </div>
+      </figure>
+    </section>
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <dl>
+        <div>
+          <dt>Video over TCP and UDP</dt>
+          <dd>Compare frame delivery and startup with the same sequence of JPEG frames over two transports.</dd>
+        </div>
+        <div>
+          <dt>Reading a web request</dt>
+          <dd>Use DNS queries, ICMP probes, packet traces, and browser diagnostics to examine one page visit.</dd>
+        </div>
+        <div>
+          <dt>Word counting with MapReduce</dt>
+          <dd>Follow emitted pairs through grouping and reduction, then compare Hadoop MapReduce with Spark RDDs.</dd>
+        </div>
+        <div>
+          <dt>Classification with Spark</dt>
+          <dd>Fit a feature pipeline on training data and examine held-out errors against a simple baseline.</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About this notebook</h2>
+      <p>This is my portfolio for Networking and Distributed Computing. It brings together the protocols, programs, and measurement methods I use in the coursework.</p>
+    </section>
+  </main>
+  <footer><a href="#top">Back to top</a><span>Networking and Distributed Computing</span></footer>
+</body>
+</html>
